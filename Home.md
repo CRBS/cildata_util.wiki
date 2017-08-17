@@ -62,8 +62,8 @@ We should do a MD5 checksum on all files
 
 ```
 insert into cil_download_status(id,image_id,is_video,file_name,download_success,
-download_time,checksum)
-values(nextval('cil_downloader_seq'),2,false,'2.jpg',true, now(),true)
+download_time,checksum,mime_type)
+values(nextval('cil_downloader_seq'),2,false,'2.jpg',true, now(),true,'video/quicktime')
 ```
 
 
