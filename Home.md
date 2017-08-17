@@ -21,6 +21,14 @@ select replace(image_id,'CIL_', '') as image_id from cil_data_type
 where is_public = true and is_video = false
 ```
 
+### First do a fake hit on cell image library page
+
+For example if downloading images or videos for 40580 use **curl** or lynx and hit the page:
+
+```Bash 
+http://www.cellimagelibrary.org/images/40580
+```
+
 ### How to download video files
 
 wget http://www.cellimagelibrary.org/images/download_jpeg/7760.jpg
