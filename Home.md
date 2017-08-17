@@ -6,7 +6,7 @@ Extract all CIL image data including video files from the OMERO server
 
 jdbc:postgresql://postgres.crbs.ucsd.edu/cil_v2
 
-username: ccdbd_dev
+username: cil_downloader
 
 
 ### SQL for retrieving video files:
@@ -57,7 +57,13 @@ We should do a MD5 checksum on all files
 * There might be corrupted data or missing data.
 
 
-###
+### Report the download status to the database
+
+```
+insert into cil_download_status(id,image_id,is_video,file_name,download_success,
+download_time,checksum)
+values(nextval('cil_downloader_seq'),2,false,'2.jpg',true, now(),true)
+```
 
 
 
