@@ -37,7 +37,7 @@ We should create a folder based on the image id. For example, a folder name, "77
 
 ### How to download all other image files
 
-**NOTE: ** For each image there should be 3 files you download and 3 entries in database.
+ **NOTE:** For each image there should be 3 files you download and 3 entries in database.
 
 wget http://www.cellimagelibrary.org/images/download_jpeg/40580.jpg
 
