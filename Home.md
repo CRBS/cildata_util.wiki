@@ -21,13 +21,28 @@ where is_public = true and is_video = false
 
 ### How to download video files
 
+wget http://www.cellimagelibrary.org/images/download_jpeg/7760.jpg
+
 wget http://www.cellimagelibrary.org/videos/7760.flv
 
 wget http://grackle.crbs.ucsd.edu:8080/OmeroWebService/images/7760.raw
 
-Note: 7760.raw needs to be renamed based on its mime type.
+Note: 7760.raw needs to be renamed based on its mime type. For example, rename 7760.raw to "7760.mov". For consistency, we need to zip the video file as 7760.zip after the extension changed.
+
+We should create a folder based on the image id. For example, a folder name, "7760" should contain
+"7760.jpg", "7760.flv" and "7760.zip"
 
 
+### How to download all other image files
 
+wget http://www.cellimagelibrary.org/images/download_jpeg/40580.jpg
 
+http://grackle.crbs.ucsd.edu:8080/OmeroWebService/images/40580.tif
+
+http://grackle.crbs.ucsd.edu:8080/OmeroWebService/images/40580.raw
+
+Note: 40580.raw should be renamed as zip file, "40580.zip".
+
+We should create a folder based on the image id. For example, a folder name, "40580" should contain
+"40580.jpg", "40580.tif" and "40580.zip"
 
