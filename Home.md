@@ -47,6 +47,10 @@ Note: 40580.raw should be renamed as zip file, "40580.zip".
 We should create a folder based on the image id. For example, a folder name, "40580" should contain
 "40580.jpg", "40580.tif" and "40580.zip"
 
+### Checksum
+We should do a MD5 checksum on all files
+
+
 ### Technical challenges
 
 * The OMERO server restarts every several hours.
