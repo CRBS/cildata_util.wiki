@@ -8,7 +8,7 @@ jdbc:postgresql://postgres.crbs.ucsd.edu/cil_v2
 
 username: cil_downloader
 
-password: by email
+password: in your email
 
 ### SQL for retrieving video files:
 ```
