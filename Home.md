@@ -1,6 +1,7 @@
 ## Database access
 
 jdbc:postgresql://postgres.crbs.ucsd.edu/cil_v2
+
 username: ccdbd_dev
 
 
