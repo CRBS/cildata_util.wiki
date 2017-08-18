@@ -37,7 +37,7 @@ wget http://www.cellimagelibrary.org/videos/7760.flv
 
 wget http://grackle.crbs.ucsd.edu:8080/OmeroWebService/images/7760.raw
 
-Note: 7760.raw needs to be renamed based on its mime type. For example, rename 7760.raw to "7760.mov". For consistency, we need to zip the video file as 7760.zip after the extension changed.
+Note: 7760.raw needs to be renamed based on its mime type. For example, rename 7760.raw to "7760.mov". In addition take this renamed file and put it in a zip file with name id.zip ie **7760.zip**
 
 We should create a folder based on the image id. For example, a folder name, "7760" should contain
 "7760.jpg", "7760.flv" and "7760.zip"
@@ -53,7 +53,9 @@ http://grackle.crbs.ucsd.edu:8080/OmeroWebService/images/40580.tif
 
 http://grackle.crbs.ucsd.edu:8080/OmeroWebService/images/40580.raw
 
-Note: 40580.raw should be renamed as zip file, "40580.zip".
+Note: 40580.raw should be renamed as zip file, "40580.zip". 
+
+In addition take this renamed file and put it in a zip file with name id.zip ie **7760.zip**
 
 We should create a folder based on the image id. For example, a folder name, "40580" should contain
 "40580.jpg", "40580.tif" and "40580.zip"
