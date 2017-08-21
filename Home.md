@@ -40,7 +40,7 @@ wget http://grackle.crbs.ucsd.edu:8080/OmeroWebService/images/7760.raw
 Note: 7760.raw needs to be renamed based on its mime type. For example, rename 7760.raw to "7760.mov". In addition take this renamed file and put it in a zip file with name id.zip ie **7760.zip**
 
 We should create a folder based on the image id. For example, a folder name, "7760" should contain
-"7760.jpg", "7760.flv" and "7760.zip"
+"7760.mov", "7760.flv" and "7760.zip"
 
 
 ### How to download all other image files
