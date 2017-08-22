@@ -55,10 +55,14 @@ http://grackle.crbs.ucsd.edu:8080/OmeroWebService/images/40580.raw
 
 Note: 40580.raw should be renamed as zip file, "40580.zip". 
 
-In addition take the image file in the zipqq and put it in a zip file with name id.zip ie **7760.zip**
+In addition, extract image file from zip file and name it:
+
+```bash
+<ID>_orig.<FORMAT>
+```
 
 We should create a folder based on the image id. For example, a folder name, "40580" should contain
-"40580.jpg", "40580.tif" and "40580.zip"
+"40580.jpg", "40580.tif", "40580.zip", and "40580_orig.tif"
 
 ### Checksum
 We should do a MD5 checksum on all files
