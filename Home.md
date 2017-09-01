@@ -51,7 +51,9 @@ wget http://www.cellimagelibrary.org/images/download_jpeg/40580.jpg
 
 http://grackle.crbs.ucsd.edu:8080/OmeroWebService/images/40580.tif
 
+```diff
 - if has_raw field is true, then download the raw file:
+```
 
 http://grackle.crbs.ucsd.edu:8080/OmeroWebService/images/40580.raw
 
