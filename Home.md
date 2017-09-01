@@ -17,7 +17,7 @@ where is_public = true and is_video = true
 ```
 ### SQL for retrieving image files:
 ```
-select replace(image_id,'CIL_', '') as image_id from cil_data_type 
+select replace(image_id,'CIL_', '') as image_id, has_raw from cil_data_type 
 where is_public = true and is_video = false
 ```
 
