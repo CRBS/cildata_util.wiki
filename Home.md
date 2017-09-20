@@ -68,6 +68,8 @@ In addition, extract image file from zip file and name it:
 We should create a folder based on the image id. For example, a folder name, "40580" should contain
 "40580.jpg", "40580.tif", "40580.zip", and "40580_orig.tif"
 
+**NOTE:** If the **.raw** aka **.zip** file has multiple entries make an **_orig** file for each entry
+
 ### Checksum
 We should do a MD5 checksum on all files
 
