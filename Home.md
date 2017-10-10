@@ -6,4 +6,4 @@ CIL Data Extraction Utility has been built to extract image and video data from 
 
 ## How it works
 
-To meet the requirements, three scripts have been developed; [cildatadownloader.py](cildatacownloader.py), cildataconverter.py, and cildataupdatedb.py.  For each image and video dataset these scripts download, convert, and update the database. 
+To meet the requirements, three scripts have been developed; [cildatadownloader.py](cildatadownloader.py), cildataconverter.py, and cildataupdatedb.py.  For each image and video dataset these scripts download, convert, and update the database. 
