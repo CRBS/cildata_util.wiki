@@ -42,6 +42,7 @@ Note: 10409.raw needs to be renamed based on its mime type. For example, rename 
 We should create a folder based on the image id. For example, a folder name, "10409" should contain
 "10409.mpg", "10409.flv", "10409.jpg", and "10409.zip"
 
+In addition, the FLV file should be converted to mp4 and given a name with the format ID_web.mp4 and stored in json and into database. See issue #4.
 
 ### How to download all other image files
 
@@ -70,6 +71,7 @@ We should create a folder based on the image id. For example, a folder name, "40
 
 **NOTE:** If the **.raw** aka **.zip** file has multiple entries make an **_orig** file for each entry
 
+In addition use the ID.jpg file to derive 3 new thumbnail files. These files should be 512x512, 140x140, 88x88 and this should be customizable. The name of the files should be ID_thumbnailx\<RES\>. See issue #3
 ### Checksum
 We should do a MD5 checksum on all files
 
