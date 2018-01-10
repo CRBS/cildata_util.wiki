@@ -4,7 +4,7 @@ This page provides instructions on how to use this tool to download and convert 
 
 WARNING THIS PAGE MAY CONTAIN ERRORS AND OMISSIONS AND WE ARE NOT RESPONSIBLE FOR DAMAGES. YOU HAVE BEEN WARNED.
 
-### Install CIL_file_download_tool
+### Step 1) Install CIL_file_download_tool
 
 First step is to install the tool.
 
@@ -15,7 +15,7 @@ make dist
 sudo pip install dist/cildata*whl
 ```
 
-### Create a directory to work in and setup database configuration file
+### Step 2) Create a directory to work in and setup database configuration file
 
 Create a directory to download data to and change to that directory. The full CIL download is a couple terabytes when all said and done so make sure you have enough space.
 
@@ -36,7 +36,7 @@ host = <HOST>
 database = <DATABASE NAME>
 ```
 
-### Download data from servers
+### Step 3) Download data from servers
 
 This step will take a while for a full download (days...) and it is suggested to use [screen][screen] command if doing this step on a remote machine so a disconnect won't stop the download.
 
@@ -49,7 +49,7 @@ cildatadownloader.py --log DEBUG db.conf .
 cildatadownloader.py --log DEBUG --skipifexists db.conf .
 ```
 
-### Check download
+### Step 4) Check download
 
 ```Bash
 cildatareport.py .
@@ -79,4 +79,24 @@ Number entries that are NOT supposed to have raw file: 959
 	image/tiff ==> 5606
 	text/plain ==> 416
 	application/vnd.ms-ims ==> 2
+```
+
+### Step 5) Convert data
+
+After data has been downloaded another tool can be run to perform necessary data conversions:
+
+```Bash
+cildataconverter.py .
+```
+
+### Step 6) Convert flash videos to mp4
+
+
+### Step 7) Create thumbnail images
+
+
+### Step 8) Update database 
+
+```Bash
+cildataupdatedb.py db.conf .
 ```
