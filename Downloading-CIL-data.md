@@ -1,4 +1,5 @@
 [screen]: https://www.gnu.org/software/screen/manual/screen.html
+[ffmpeg]: https://www.ffmpeg.org/
 
 This page provides instructions on how to use this tool to download and convert CIL data from legacy servers. 
 
@@ -91,8 +92,13 @@ cildataconverter.py .
 
 ### Step 6) Convert flash videos to mp4
 
+Create the script mentioned on this ticket: 
+https://github.com/slash-segmentation/CIL_file_download_tool/issues/4
+
+and run it on the videos directory. The above script assumes [ffmpeg][ffmpeg] is installed.
 
 ### Step 7) Create thumbnail images
+
 
 
 ### Step 8) Update database 
