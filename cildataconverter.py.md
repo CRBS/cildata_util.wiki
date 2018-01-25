@@ -60,7 +60,7 @@ usage: cildataconverter.py [-h] [--log {DEBUG,INFO,WARNING,ERROR,CRITICAL}]
 
               For more information visit:
 
-              https://github.com/slash-segmentation/CIL_file_download_tool/wiki
+              https://github.com/slash-segmentation/cildata_util/wiki
     
 
 positional arguments:
