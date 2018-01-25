@@ -1,15 +1,6 @@
 ## Objective:
 Extract all CIL image data including video files from the OMERO server
 
-
-### Database access
-
-jdbc:postgresql://postgres.crbs.ucsd.edu/cil_v2
-
-username: cil_downloader
-
-password: in your email
-
 ### SQL for retrieving video files:
 ```
 select replace(image_id,'CIL_', '') as image_id from cil_data_type 
