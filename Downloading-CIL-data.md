@@ -10,7 +10,7 @@ WARNING THIS PAGE MAY CONTAIN ERRORS AND OMISSIONS AND WE ARE NOT RESPONSIBLE FO
 First step is to install the tool.
 
 ```Bash
-git clone https://github.com/slash-segmentation/CIL_file_download_tool.git
+git clone https://github.com/CRBS/CIL_file_download_tool.git
 cd CIL_file_download_tool
 make dist
 sudo pip install dist/cildata*whl
@@ -93,14 +93,14 @@ cildataconverter.py .
 ### Step 6) Convert flash videos to mp4
 
 Create the script mentioned on this ticket: 
-https://github.com/slash-segmentation/cildata_util/issues/4
+https://github.com/CRBS/cildata_util/issues/4
 
 and run it on the videos directory. The above script assumes [ffmpeg][ffmpeg] is installed.
 
 ### Step 7) Create thumbnail images
 
 Create the script mentioned on this ticket:
-https://github.com/slash-segmentation/cildata_util/issues/3
+https://github.com/CRBS/cildata_util/issues/3
 
 and run it on the data. The script should create a **thumbnails** under **images/** and **videos/** directories.
 
