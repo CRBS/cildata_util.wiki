@@ -1,5 +1,7 @@
 This script generates thumbnail images of files with suffix specified by `--suffix` flag in sizes specified by `--sizes` flag. 
 
+Output when passing **--help** on command line:
+
 ```Bash
 usage: cildatathumbnailcreator.py [-h]
                                   [--log {DEBUG,INFO,WARNING,ERROR,CRITICAL}]
